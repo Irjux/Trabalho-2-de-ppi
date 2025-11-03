@@ -1,0 +1,25 @@
+{
+  "name": "trabalhoppi2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Irjux/PPI-2.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Irjux/PPI-2/issues"
+  },
+  "homepage": "https://github.com/Irjux/PPI-2#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "node": "^25.1.0"
+  }
+}
